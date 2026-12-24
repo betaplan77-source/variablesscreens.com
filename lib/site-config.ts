@@ -1,13 +1,14 @@
 export const SITE_CONFIG = {
   name: 'Variable Screens',
   shortName: 'Variable Screens',
-  domain: 'variablesscreens.com',
-  url: 'https://variablesscreens.com',
-  title: 'Variable Screens — Cloud Dashboard Display & Digital Signage Software',
+  domain: 'variablscreens.com',
+  url: 'https://variablscreens.com',
+  title: 'Variable Screens — Cloud Dashboard Display & Digital Signage',
   description:
-    'Turn any office TV, wall monitor, or mini PC into an always-on dashboard screen. Manage Power BI, Looker, Grafana, spreadsheets, and media remotely from $5 per display.',
+    'Turn any office TV, wall monitor, or mini PC into an always-on dashboard screen. Manage Power BI, Looker, Grafana, and media remotely from $5/screen.',
   keywords: [
     'variable screens',
+    'variablscreens',
     'dashboard tv software',
     'wallboard digital signage',
     'cloud screen management',
@@ -18,8 +19,8 @@ export const SITE_CONFIG = {
     'noc wallboard displays',
     'power bi tv signage',
   ],
-  ogImage: 'https://variablesscreens.com/og-image.png',
-  logo: 'https://variablesscreens.com/logo.svg',
+  ogImage: 'https://variablscreens.com/og-image.png',
+  logo: 'https://variablscreens.com/logo.svg',
   links: {
     bookDemo: 'https://calendar.app.google/E9MHALEJbCJkrbcT6',
     googlePlay: 'https://play.google.com/store/apps/details?id=com.variabl.player',

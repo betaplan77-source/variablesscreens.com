@@ -77,6 +77,9 @@ export const metadata: Metadata = {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
   },
+  verification: {
+    google: "3X6e8lnlOA-pPjMJbSpbfy2b8ECwKGobxXsvZZ489ZY",
+  },
 };
 
 export default function RootLayout({

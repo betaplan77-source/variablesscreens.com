@@ -39,7 +39,7 @@ export default function Footer({ recentPosts = [] }: FooterProps) {
             />
           </Link>
           <p className="mt-4 text-[12px] text-gray-500 leading-relaxed max-w-[200px]">
-            Cloud digital signage and live dashboard displays at variablesscreens.com.
+            Cloud digital signage and live dashboard displays at variablscreens.com.
           </p>
         </div>
 

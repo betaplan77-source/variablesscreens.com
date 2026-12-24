@@ -96,13 +96,33 @@ export function BlogMarkdownRenderer({ content }: BlogMarkdownRendererProps) {
           ol: ({ children }) => <ol className="blog-ol">{children}</ol>,
           li: ({ children }) => <li className="blog-li">{children}</li>,
           hr: () => <hr className="blog-hr" />,
-          a: ({ href, children }) => {
+          a: ({ href, children, className }) => {
             const isExternal =
-              href?.startsWith('http') && !href?.includes('variablesscreens.com');
+              href?.startsWith('http') && !href?.includes('variablscreens.com');
+            const isHashLink = href?.startsWith('#');
+            const handleHashClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+              if (!isHashLink || !href) return;
+              const targetId = href.slice(1);
+              const element = document.getElementById(targetId);
+              if (!element) return;
+              e.preventDefault();
+              element.classList.remove('heading-highlight-pulse');
+              void element.offsetWidth;
+              element.classList.add('heading-highlight-pulse');
+              const y = element.getBoundingClientRect().top + window.pageYOffset - 96;
+              window.scrollTo({ top: y, behavior: 'smooth' });
+              if (window.history?.pushState) {
+                window.history.pushState(null, '', href);
+              }
+              setTimeout(() => {
+                element.classList.remove('heading-highlight-pulse');
+              }, 2000);
+            };
             return (
               <a
                 href={href}
-                className="blog-link"
+                className={className || 'blog-link'}
+                onClick={isHashLink ? handleHashClick : undefined}
                 target={isExternal ? '_blank' : undefined}
                 rel={isExternal ? 'noopener noreferrer' : undefined}
               >
@@ -137,8 +157,8 @@ export function BlogMarkdownRenderer({ content }: BlogMarkdownRendererProps) {
                   <Image
                     src={src}
                     alt={alt || 'Variable Screens guide illustration'}
-                    width={800}
-                    height={450}
+                    width={1600}
+                    height={1034}
                     className="blog-img"
                     loading="lazy"
                     unoptimized={isExternal}
