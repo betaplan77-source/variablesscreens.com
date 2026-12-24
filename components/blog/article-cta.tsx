@@ -33,6 +33,7 @@ export function ArticleCta() {
           <a
             href={SITE_CONFIG.links.bookDemo}
             target="_blank"
+
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 bg-white text-neutral-800 text-sm font-medium rounded-full border border-neutral-200 hover:bg-neutral-50 transition-colors"
           >
