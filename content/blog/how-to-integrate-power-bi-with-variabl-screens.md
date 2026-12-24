@@ -8,7 +8,7 @@ coverImage: "/blog/power-bi-integration/cover.webp"
 author:
   name: "Sam Reed"
   picture: "/author/editorial.png"
-  role: "Solutions Architecture at Variable Screens"
+  role: "Solutions Architecture at Variabl Screens"
 tags:
   - "Power BI"
   - "Digital Signage"
@@ -29,11 +29,11 @@ faqs:
     answer: "API authentication and embedded rendering are separate. For production App Owns Data embedding, the target workspace must be assigned to an eligible dedicated capacity such as Power BI Embedded (A1 or higher) or eligible Premium/Fabric capacity."
 ---
 
-# How to Integrate Power BI with Variable Screens: Single Sign-On vs. Service Principal
+# How to Integrate Power BI with Variabl Screens: Single Sign-On vs. Service Principal
 
 Putting live Power BI reports on office TVs, operations walls, and shop-floor displays sounds straightforward until you try doing it inside a regular browser tab. Sessions expire overnight, MFA prompts interrupt unattended monitors, and nobody wants to type corporate credentials using a TV remote.
 
-To solve this cleanly, our digital signage platform (**Variable Screens** / the **Variabl** dashboard shown in the screenshots below) supports two secure ways to connect private Power BI content. Pick the setup method that fits your team to jump straight to its walkthrough:
+To solve this cleanly, our digital signage platform (**Variabl Screens** / the **Variabl** dashboard shown in the screenshots below) supports two secure ways to connect private Power BI content. Pick the setup method that fits your team to jump straight to its walkthrough:
 
 <div class="method-jump-grid">
   <a href="#method-1-connect-power-bi-with-microsoft-single-sign-on-sso" class="method-jump-card">

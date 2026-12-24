@@ -78,7 +78,7 @@ export function getAllPosts(): BlogPost[] {
         category: inferCategory(slug, matterResult.data.category),
         readingTime: calculateReadingTime(content),
         author: {
-          name: matterResult.data.author?.name || 'Variable Screens Editorial',
+          name: matterResult.data.author?.name || 'Variabl Screens Editorial',
           picture: matterResult.data.author?.picture || '/author/editorial.png',
           role: matterResult.data.author?.role || 'Display Strategy & Operations',
         },
@@ -114,7 +114,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
       category: inferCategory(slug, matterResult.data.category),
       readingTime: calculateReadingTime(content),
       author: {
-        name: matterResult.data.author?.name || 'Variable Screens Editorial',
+        name: matterResult.data.author?.name || 'Variabl Screens Editorial',
         picture: matterResult.data.author?.picture || '/author/editorial.png',
         role: matterResult.data.author?.role || 'Display Strategy & Operations',
       },

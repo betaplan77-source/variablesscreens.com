@@ -28,10 +28,10 @@ export default function Footer({ recentPosts = [] }: FooterProps) {
     <footer id="resources" className="border-t border-black/5 py-20 pb-0 bg-white">
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-5 gap-12 md:gap-8 mb-16">
         <div className="col-span-2 md:col-span-1">
-          <Link href="/" className="inline-flex items-center gap-2.5 group" aria-label="Variable Screens home">
+          <Link href="/" className="inline-flex items-center gap-2.5 group" aria-label="Variabl Screens home">
             <Image
               src="/logo.svg"
-              alt="Variable Screens brand mark"
+              alt="Variabl Screens brand mark"
               width={32}
               height={32}
               loading="lazy"

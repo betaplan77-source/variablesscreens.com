@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const keywords =
     post.tags && post.tags.length > 0
       ? post.tags
-      : [post.category, 'digital signage', 'dashboard displays', 'wallboard tv', 'variable screens'];
+      : [post.category, 'digital signage', 'dashboard displays', 'wallboard tv', 'variabl screens'];
 
   return {
     title: post.title,
@@ -172,7 +172,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <div className="relative">
               <Image
                 src="/logo.svg"
-                alt="Variable Screens brand mark"
+                alt="Variabl Screens brand mark"
                 width={26}
                 height={26}
                 className="w-6.5 h-6.5 transition-transform duration-500 group-hover:rotate-180"

@@ -10,8 +10,8 @@ export async function GET() {
     <loc>${baseUrl}/</loc>
     <video:video>
       <video:thumbnail_loc>${baseUrl}/demo-video-poster.png</video:thumbnail_loc>
-      <video:title>Variable Screens Live Walkthrough — Cloud Dashboard Signage</video:title>
-      <video:description>See how Variable Screens turns office TVs and wall monitors into crisp, unattended dashboard displays across Android TV and Windows.</video:description>
+      <video:title>Variabl Screens Live Walkthrough — Cloud Dashboard Signage</video:title>
+      <video:description>See how Variabl Screens turns office TVs and wall monitors into crisp, unattended dashboard displays across Android TV and Windows.</video:description>
       <video:content_loc>${baseUrl}/demo-walkthrough.mp4</video:content_loc>
       <video:publication_date>2026-01-15T09:00:00+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>

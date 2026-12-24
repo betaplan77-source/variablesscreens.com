@@ -156,7 +156,7 @@ export function BlogMarkdownRenderer({ content }: BlogMarkdownRendererProps) {
                 <div className="blog-img-wrap">
                   <Image
                     src={src}
-                    alt={alt || 'Variable Screens guide illustration'}
+                    alt={alt || 'Variabl Screens guide illustration'}
                     width={1600}
                     height={1034}
                     className="blog-img"

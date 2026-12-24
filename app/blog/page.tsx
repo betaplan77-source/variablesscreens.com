@@ -10,14 +10,14 @@ import { SITE_CONFIG } from '@/lib/site-config';
 export const metadata: Metadata = {
   title: 'Blog & Screen Playbooks',
   description:
-    'Setup guides, dashboard architecture notes, and digital signage playbooks for offices, control rooms, and shared TV walls from Variable Screens.',
+    'Setup guides, dashboard architecture notes, and digital signage playbooks for offices, control rooms, and shared TV walls from Variabl Screens.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/blog`,
   },
   openGraph: {
     title: `Blog & Screen Playbooks | ${SITE_CONFIG.name}`,
     description:
-      'Setup guides, dashboard architecture notes, and digital signage playbooks from Variable Screens.',
+      'Setup guides, dashboard architecture notes, and digital signage playbooks from Variabl Screens.',
     url: `${SITE_CONFIG.url}/blog`,
     siteName: SITE_CONFIG.name,
     type: 'website',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         url: SITE_CONFIG.ogImage,
         width: 1200,
         height: 630,
-        alt: 'Variable Screens Blog and Screen Playbooks',
+        alt: 'Variabl Screens Blog and Screen Playbooks',
       },
     ],
   },
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `Blog & Screen Playbooks | ${SITE_CONFIG.name}`,
     description:
-      'Setup guides, dashboard architecture notes, and digital signage playbooks from Variable Screens.',
+      'Setup guides, dashboard architecture notes, and digital signage playbooks from Variabl Screens.',
     images: [SITE_CONFIG.ogImage],
   },
 };
@@ -47,7 +47,7 @@ export default function BlogIndexPage() {
     '@type': 'Blog',
     name: `${SITE_CONFIG.name} Blog`,
     description:
-      'Setup guides, dashboard architecture notes, and digital signage playbooks from Variable Screens.',
+      'Setup guides, dashboard architecture notes, and digital signage playbooks from Variabl Screens.',
     url: `${SITE_CONFIG.url}/blog`,
     publisher: {
       '@type': 'Organization',
@@ -74,7 +74,7 @@ export default function BlogIndexPage() {
             <div className="relative">
               <Image
                 src="/logo.svg"
-                alt="Variable Screens brand mark"
+                alt="Variabl Screens brand mark"
                 width={26}
                 height={26}
                 className="w-6.5 h-6.5 transition-transform duration-500 group-hover:rotate-180"
@@ -107,7 +107,7 @@ export default function BlogIndexPage() {
         <div className="max-w-5xl mx-auto text-center space-y-4">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-neutral-100 text-neutral-800 border border-neutral-200/80">
             <Sparkles className="w-3.5 h-3.5 text-neutral-800" aria-hidden="true" />
-            <span>Variable Screens Journal</span>
+            <span>Variabl Screens Journal</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-neutral-950 leading-[1.12]">

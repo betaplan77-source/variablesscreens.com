@@ -1,13 +1,13 @@
 export const SITE_CONFIG = {
-  name: 'Variable Screens',
-  shortName: 'Variable Screens',
+  name: 'Variabl Screens',
+  shortName: 'Variabl Screens',
   domain: 'variablscreens.com',
   url: 'https://variablscreens.com',
-  title: 'Variable Screens — Cloud Dashboard Display & Digital Signage',
+  title: 'Variabl Screens — Cloud Dashboard Display & Digital Signage',
   description:
     'Turn any office TV, wall monitor, or mini PC into an always-on dashboard screen. Manage Power BI, Looker, Grafana, and media remotely from $5/screen.',
   keywords: [
-    'variable screens',
+    'variabl screens',
     'variablscreens',
     'dashboard tv software',
     'wallboard digital signage',

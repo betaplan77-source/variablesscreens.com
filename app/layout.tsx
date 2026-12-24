@@ -51,7 +51,7 @@ export const metadata: Metadata = {
         url: SITE_CONFIG.ogImage,
         width: 1200,
         height: 630,
-        alt: "Variable Screens cloud digital signage platform displaying live dashboards",
+        alt: "Variabl Screens cloud digital signage platform displaying live dashboards",
       },
     ],
   },

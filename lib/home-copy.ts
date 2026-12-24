@@ -18,7 +18,7 @@ export interface HomeFaqItem {
 export const HERO_SLIDES = [
   {
     src: '/slides/screen-dashboard-1.webp',
-    alt: 'Variable Screens wallboard displaying live operational metrics across a widescreen TV',
+    alt: 'Variabl Screens wallboard displaying live operational metrics across a widescreen TV',
   },
   {
     src: '/slides/screen-dashboard-2.webp',
@@ -38,7 +38,7 @@ export const HERO_SLIDES = [
   },
   {
     src: '/slides/screen-dashboard-6.webp',
-    alt: 'Multi-screen analytics playlist managed remotely through Variable Screens',
+    alt: 'Multi-screen analytics playlist managed remotely through Variabl Screens',
   },
   {
     src: '/slides/screen-dashboard-7.webp',
@@ -48,7 +48,7 @@ export const HERO_SLIDES = [
 
 export const HOME_COPY = {
   nav: {
-    why: 'Why Variable Screens',
+    why: 'Why Variabl Screens',
     players: 'Screen Players',
     blog: 'Blog',
     faq: 'FAQ',
@@ -78,7 +78,7 @@ export const HOME_COPY = {
       ],
       cta: 'Install via Google Play',
       footnote: 'Ready for Android TV, Google TV & HDMI streaming sticks.',
-      imageAlt: 'Variable Screens player running borderless dashboards on an Android TV display',
+      imageAlt: 'Variabl Screens player running borderless dashboards on an Android TV display',
     },
     windows: {
       title: 'Windows Desktop Player',
@@ -91,7 +91,7 @@ export const HOME_COPY = {
       ],
       cta: 'Get on Microsoft Store',
       footnote: 'Built for Windows 10 & Windows 11',
-      imageAlt: 'Variable Screens Windows application driving multi-monitor dashboard walls',
+      imageAlt: 'Variabl Screens Windows application driving multi-monitor dashboard walls',
     },
     tabRevolver: {
       title: 'Tab Revolver',
@@ -105,8 +105,8 @@ export const HOME_COPY = {
   },
   demo: {
     eyebrow: 'LIVE WALKTHROUGH',
-    heading: 'See Variable Screens bring wall displays to life',
-    posterAlt: 'Play Variable Screens walkthrough showing live dashboard playlists on mounted TVs',
+    heading: 'See Variabl Screens bring wall displays to life',
+    posterAlt: 'Play Variabl Screens walkthrough showing live dashboard playlists on mounted TVs',
   },
   socialProof: {
     rating: '4.5',
@@ -160,7 +160,7 @@ export const HOME_COPY = {
         description:
           'Deploy right away on existing smart TVs, unused laptops, or an affordable mini PC without buying locked-down boxes.',
         image: '/cards/feature-card-6.webp',
-        alt: 'Standard smart TV and compact mini PC running Variable Screens signage software',
+        alt: 'Standard smart TV and compact mini PC running Variabl Screens signage software',
       },
     ] as HomeFeature[],
   },
@@ -169,11 +169,11 @@ export const HOME_COPY = {
     subtitle:
       'Keep your analytics where they already live. Stream Power BI reports, Looker dashboards, Grafana panels, Google Sheets, Microsoft 365 files, live web apps, and video feeds directly to any screen.',
     imageAlt:
-      'Variable Screens integrations including Power BI, Grafana, Looker, Google Sheets, Microsoft Excel, Outlook Calendar, Weather, and YouTube',
+      'Variabl Screens integrations including Power BI, Grafana, Looker, Google Sheets, Microsoft Excel, Outlook Calendar, Weather, and YouTube',
   },
   useCases: {
     eyebrow: 'BUILT FOR REAL SPACES',
-    heading: 'Spaces powered by Variable Screens',
+    heading: 'Spaces powered by Variabl Screens',
     subtitle: 'Designed for shared displays that teams actually rely on throughout the day',
     items: [
       {
@@ -223,7 +223,7 @@ export const HOME_COPY = {
     description:
       'Our desktop player runs on Electron for dependable cross-platform performance and clear architecture. Security-conscious organizations that require code inspection or internal review can request direct source access.',
     cta: 'Request source code review',
-    imageAlt: 'Security padlock illustration representing Variable Screens local privacy and code transparency',
+    imageAlt: 'Security padlock illustration representing Variabl Screens local privacy and code transparency',
   },
   blogSection: {
     eyebrow: 'BLOG & PLAYBOOKS',
@@ -246,12 +246,12 @@ export const HOME_COPY = {
     subheading: 'Straight answers on supported TVs, private dashboards, offline caching, and rollout',
     items: [
       {
-        question: 'How is Variable Screens different from a simple browser tab rotator?',
+        question: 'How is Variabl Screens different from a simple browser tab rotator?',
         answer:
-          'A browser extension is handy for quick tests, but it keeps toolbars on screen, cannot be managed from another location, and stalls when a session times out. Variable Screens gives you true chrome-free fullscreen across Android TV and Windows, centralized playlist editing, and automatic recovery built for nonstop operation.',
+          'A browser extension is handy for quick tests, but it keeps toolbars on screen, cannot be managed from another location, and stalls when a session times out. Variabl Screens gives you true chrome-free fullscreen across Android TV and Windows, centralized playlist editing, and automatic recovery built for nonstop operation.',
       },
       {
-        question: 'Can I run Variable Screens directly on Android TV or Google TV?',
+        question: 'Can I run Variabl Screens directly on Android TV or Google TV?',
         answer:
           'Yes. Download our player app from the Google Play Store on any Android TV, Google TV, or compatible streaming stick, then pair the display in seconds with the 6-digit code shown on screen — no external computer needed.',
       },
@@ -278,12 +278,12 @@ export const HOME_COPY = {
       {
         question: 'Will I have to purchase specialized signage media boxes?',
         answer:
-          'Not at all. Variable Screens is built to work with hardware you already have on hand — Android TVs, Google TV dongles, existing Windows 10/11 desktops, spare notebooks, or low-cost mini PCs.',
+          'Not at all. Variabl Screens is built to work with hardware you already have on hand — Android TVs, Google TV dongles, existing Windows 10/11 desktops, spare notebooks, or low-cost mini PCs.',
       },
       {
         question: 'What does a digital signage player actually do, and do I need extra gear?',
         answer:
-          'In older signage setups, you had to buy a separate hardware box for every monitor. Variable Screens turns your existing Android TV or Windows computer directly into the player, eliminating single-purpose hardware costs.',
+          'In older signage setups, you had to buy a separate hardware box for every monitor. Variabl Screens turns your existing Android TV or Windows computer directly into the player, eliminating single-purpose hardware costs.',
       },
       {
         question: 'Does the Windows app handle multi-monitor setups and interactive desks?',
@@ -298,7 +298,7 @@ export const HOME_COPY = {
     ] as HomeFaqItem[],
   },
   bottomCta: {
-    line1: 'Browser tabs helped you experiment. Variable Screens gives your walls',
+    line1: 'Browser tabs helped you experiment. Variabl Screens gives your walls',
     line2: 'the polish they were built for',
     subtitle: 'Borderless. Dependable. Free to get started.',
     primaryCta: 'Explore Screen Players',

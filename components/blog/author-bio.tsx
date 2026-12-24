@@ -35,7 +35,7 @@ export function AuthorBio({ author, date }: Props) {
         </div>
         <h4 className="text-base font-bold text-neutral-900">{author.name}</h4>
         <p className="text-[13.5px] text-neutral-600 leading-relaxed">
-          {author.role || 'Editorial Team at Variable Screens'}. Publishing field guides on cloud display networks, live dashboard walls, and workplace communication.
+          {author.role || 'Editorial Team at Variabl Screens'}. Publishing field guides on cloud display networks, live dashboard walls, and workplace communication.
         </p>
       </div>
     </div>

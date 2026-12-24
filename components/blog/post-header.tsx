@@ -66,7 +66,7 @@ export function PostHeader({
           </div>
           <div>
             <div className="font-semibold text-neutral-900 text-sm">
-              {author?.name || 'Variable Screens Editorial'}
+              {author?.name || 'Variabl Screens Editorial'}
             </div>
             <div className="text-xs text-neutral-500">
               {author?.role || 'Display Strategy & Operations'}

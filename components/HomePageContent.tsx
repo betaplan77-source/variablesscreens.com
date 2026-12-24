@@ -141,7 +141,7 @@ export default function HomePageContent({ posts }: HomePageContentProps) {
       {
         '@type': 'VideoObject',
         '@id': `${SITE_CONFIG.url}/#demo-video`,
-        name: 'Variable Screens Live Walkthrough',
+        name: 'Variabl Screens Live Walkthrough',
         description: t.demo.heading,
         thumbnailUrl: [`${SITE_CONFIG.url}/demo-video-poster.png`],
         uploadDate: '2026-01-15T09:00:00+00:00',
@@ -179,11 +179,11 @@ export default function HomePageContent({ posts }: HomePageContentProps) {
 
       {/* Floating Glass Header Navigation */}
       <header className="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-white/30 backdrop-blur-lg rounded-full px-2 py-1.5 shadow-[0_8px_32px_rgba(0,0,0,0.08)] transition-all duration-300 w-auto gap-5 max-w-3xl flex items-center justify-between border border-white/60">
-        <Link href="/" className="flex items-center group pl-2" aria-label="Variable Screens homepage">
+        <Link href="/" className="flex items-center group pl-2" aria-label="Variabl Screens homepage">
           <div className="relative">
             <Image
               src="/logo.svg"
-              alt="Variable Screens brand mark"
+              alt="Variabl Screens brand mark"
               width={24}
               height={24}
               className="w-6 h-6 transition-transform duration-1000 group-hover:rotate-180"
@@ -257,7 +257,7 @@ export default function HomePageContent({ posts }: HomePageContentProps) {
             <div className="absolute inset-0 z-0">
               <Image
                 src="/hero-wall-backdrop.webp"
-                alt="Warm wooden wall framing an office smart television running Variable Screens"
+                alt="Warm wooden wall framing an office smart television running Variabl Screens"
                 fill
                 className="object-cover"
                 priority
@@ -550,7 +550,7 @@ export default function HomePageContent({ posts }: HomePageContentProps) {
               {!isPlayingDemo ? (
                 <button
                   type="button"
-                  aria-label="Play Variable Screens live walkthrough video"
+                  aria-label="Play Variabl Screens live walkthrough video"
                   className="absolute inset-0 w-full h-full flex flex-col items-center justify-center cursor-pointer"
                   onClick={() => setIsPlayingDemo(true)}
                 >
@@ -659,7 +659,7 @@ export default function HomePageContent({ posts }: HomePageContentProps) {
                       <Image
                         key={i}
                         src={`/clients/partner-logo-${i + 1}.png`}
-                        alt={`Organization displaying dashboards with Variable Screens ${i + 1}`}
+                        alt={`Organization displaying dashboards with Variabl Screens ${i + 1}`}
                         width={120}
                         height={40}
                         loading="lazy"
@@ -703,7 +703,7 @@ export default function HomePageContent({ posts }: HomePageContentProps) {
               <div className="flex flex-col items-center justify-center mb-6">
                 <Image
                   src="/logo.svg"
-                  alt="Variable Screens emblem"
+                  alt="Variabl Screens emblem"
                   width={40}
                   height={40}
                   loading="lazy"
