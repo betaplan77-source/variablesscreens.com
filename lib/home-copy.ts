@@ -60,7 +60,7 @@ export const HOME_COPY = {
     subtitle:
       'Purpose-built display software for modern offices, operations centers, retail spaces, and every shared TV in between',
     primaryCta: 'Launch Your First Screen',
-    secondaryCta: 'Schedule a Walkthrough',
+    secondaryCta: 'Book a Demo',
     footnote: 'Free to begin · Works on screens you already own',
   },
   products: {
@@ -302,6 +302,6 @@ export const HOME_COPY = {
     line2: 'the polish they were built for',
     subtitle: 'Borderless. Dependable. Free to get started.',
     primaryCta: 'Explore Screen Players',
-    secondaryCta: 'Schedule a Walkthrough',
+    secondaryCta: 'Book a Demo',
   },
 } as const;
