@@ -123,6 +123,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         },
       },
       articleSection: post.category,
+      wordCount: post.content.trim().split(/\s+/).filter(Boolean).length,
       keywords: post.tags ? post.tags.join(', ') : undefined,
     },
     {

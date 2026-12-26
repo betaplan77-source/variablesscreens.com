@@ -382,6 +382,9 @@ html {
   .method-jump-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .method-jump-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .method-jump-card {
